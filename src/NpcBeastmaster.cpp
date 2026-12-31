@@ -20,6 +20,7 @@
 #include "Chat.h"
 #include "Common.h"
 #include "Config.h"
+#include "DatabaseEnv.h"
 #include "Pet.h"
 #include "Player.h"
 #include "ScriptMgr.h"
